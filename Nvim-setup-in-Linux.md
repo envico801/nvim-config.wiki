@@ -64,10 +64,10 @@ if [[ "$SYSTEM_PYTHON" = true ]]; then
 
     # If we use system Python, we need to install these Python packages under user HOME,
     # since we do not have permission to install them under system directories.
-    pip install --user pynvim pylint jedi flake8
+    pip install --user pynvim pylint jedi flake8 black
 else
     echo "Using custom Python"
-    pip install pynvim pylint jedi flake8
+    pip install pynvim pylint jedi flake8 black
 fi
 
 
