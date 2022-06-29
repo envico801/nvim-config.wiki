@@ -1,0 +1,1 @@
+1. this wiki contains a lot of use vim knowledge: https://github.com/lacygoill/wiki/tree/master/vim
