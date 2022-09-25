@@ -1,0 +1,2 @@
+1. this wiki contains a lot of use vim knowledge: https://github.com/lacygoill/wiki/tree/master/vim
+2. make nvim recognize key combinations like `ctrl-shift-p`, https://alpha2phi.medium.com/neovim-101-terminal-and-shell-5be83b9f2b88
